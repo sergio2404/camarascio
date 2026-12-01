@@ -4,7 +4,7 @@ const camarasConfig = [
     { 
         nombre: "La Serena", 
         tipo: "youtube", 
-        enlace: "https://www.youtube.com/live/zfeY-lHAWPM?si=yKBBa24qJT1drzTT" 
+        enlace: "https://www.youtube.com/live/W0saA8N-cso?si=MjywaMHUgKkIrmLc" 
     },
     { 
         nombre: "Valparaíso", 
