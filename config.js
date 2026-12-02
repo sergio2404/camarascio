@@ -29,6 +29,6 @@ const camarasConfig = [
     { 
         nombre: "Viña del Mar", 
         tipo: "youtube", 
-        enlace: "https://www.youtube.com/live/4xN0GmV18J0?si=33Ql-nKeb9wOYaer" 
+        enlace: "https://www.youtube.com/live/d35YxvePkL4?si=EN1rcZpQNQTv42TV" 
     }
 ];
