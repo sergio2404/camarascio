@@ -1,6 +1,6 @@
 // config.js
 // Aquí puedes pegar el ID del video o el enlace COMPLETO de YouTube.
-const camarasConfig = [
+window.camarasConfig = [
     { 
         nombre: "La Serena", 
         tipo: "youtube", 
