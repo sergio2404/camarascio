@@ -29,7 +29,7 @@ window.camarasConfig = [
     { 
         nombre: "El Quisco", 
         tipo: "youtube", 
-        enlace: "https://www.youtube.com/live/R_p1HUYLtFg?si=PYasvPHIJkMlmBOo" 
+        enlace: "https://www.youtube.com/live/TObzj--t6L4?si=MyOUJI3NO02PA4kE" 
     },
     { 
         nombre: "Llolleo", 
