@@ -14,7 +14,7 @@ window.camarasConfig = [
     { 
         nombre: "Viña del Mar", 
         tipo: "youtube", 
-        enlace: "https://www.youtube.com/live/d35YxvePkL4?si=EN1rcZpQNQTv42TV" 
+        enlace: "https://www.youtube.com/live/pcuIPu9Bf-4?si=dXtVLhWGLhMuvbHR" 
     },
     { 
         nombre: "San Antonio", 
