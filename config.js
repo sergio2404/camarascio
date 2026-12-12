@@ -4,7 +4,7 @@ window.camarasConfig = [
     { 
         nombre: "La Serena", 
         tipo: "youtube", 
-        enlace: "https://www.youtube.com/live/W0saA8N-cso?si=MjywaMHUgKkIrmLc" 
+        enlace: "https://www.youtube.com/live/pcvb3QizeYA?si=__HRtz8q2j6imyfV" 
     },
     { 
         nombre: "Valparaíso", 
