@@ -4,7 +4,7 @@ window.camarasConfig = [
     { 
         nombre: "La Serena", 
         tipo: "youtube", 
-        enlace: "https://www.youtube.com/live/pcvb3QizeYA?si=__HRtz8q2j6imyfV" 
+        enlace: "https://www.youtube.com/live/43S_KOp2glo?si=xPhN7bLnMDmjl8Db" 
     },
     { 
         nombre: "Valparaíso", 
@@ -29,7 +29,7 @@ window.camarasConfig = [
     { 
         nombre: "El Quisco", 
         tipo: "youtube", 
-        enlace: "https://www.youtube.com/live/TObzj--t6L4?si=MyOUJI3NO02PA4kE" 
+        enlace: "https://www.youtube.com/live/GtLPp39wiuA?si=6afzsGmk3n7pO1oU" 
     },
     { 
         nombre: "Llolleo", 
